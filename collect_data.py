@@ -6,4 +6,6 @@ path = f"data/{label}"
 
 if not os.path.exists(path):
     os.makedirs(path)
-    
+
+cam = cv2.VideoCapture(0)
+print("Camera is on! Press 's' to save or 'q' to quit. ")
