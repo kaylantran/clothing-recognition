@@ -6,7 +6,6 @@ __pycache__/
 
 # local data
 data/
-processed_data/
 
 # OS files
 Thumbs.db
